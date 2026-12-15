@@ -1,0 +1,13 @@
+STATUS PROJECT — DRAFT, VERIFIKASI ATURAN PENDING
+Student: Steven Romallo
+NIM: 101012330128
+Lab ID: SR-128, dipilih sendiri oleh pengguna; bukan ID yang diklaim dari dosen
+Reference PDFs: belum tersedia
+Individual benchmark: 9/9 hasil aktual
+Individual challenge: 6/6 hasil aktual
+K6: semua checks lulus; failed requests 0% pada seluruh run; beberapa P95 gagal threshold
+Resource: spike_2 7 sampel, spike_3 1 sampel tidak lengkap; median spike tidak dihitung
+Report: report/Laporan_SR128_DRAFT.pdf dan .docx
+Video: documentation/video_script_SR128.md; belum direkam
+Project container: dihentikan setelah pengujian
+Berikut: verifikasi dokumen dosen dan ID, lengkapi screenshot, periksa DOCX, rekam video.

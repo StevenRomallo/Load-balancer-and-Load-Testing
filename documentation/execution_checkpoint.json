@@ -1,0 +1,56 @@
+{
+  "current_phase": "COMPLETED_WITH_LIMITATIONS",
+  "completed_phases": [
+    "Docker Engine access verified outside sandbox",
+    "k6 v2.4.0 portable installed and SHA256 verified",
+    "NGINX config and API smoke test",
+    "routing 1, 2 and 6 replicas",
+    "3 second k6 smoke test",
+    "project containers stopped",
+    "short validation of benchmark runner for 1, 2, 6 replicas",
+    "short demo validation on alternate port with 1 and 4 replicas"
+  ],
+  "pending_phases": [
+    "reference review",
+    "demo on port 8080",
+    "final benchmark",
+    "challenge",
+    "resource analysis",
+    "final report"
+  ],
+  "environment_status": "Docker running; access requires outside sandbox in this session; port 8080 occupied by unrelated container",
+  "lab_id_status": "SR-128 selected by user, not instructor-assigned",
+  "completed_demo_runs": 0,
+  "completed_benchmark_runs": 9,
+  "completed_challenge_runs": 6,
+  "resource_monitoring_status": "15/15 have data; spike_2 has 7 complete samples, spike_3 has 9 complete and 1 incomplete; spike resource median omitted",
+  "generated_graphs": [
+    "throughput.png",
+    "p95_ms.png",
+    "challenge.png"
+  ],
+  "report_status": "SR-128 draft DOCX visually reviewed in Word; median table pagination fixed; compliance unverified",
+  "last_error": "Resource --require-complete exit 1: incomplete spike_3 sample; results retained",
+  "next_required_action": "Verify reference PDFs and SR-128 acceptance; review incomplete spike monitoring; record video",
+  "completed_alternative_demo_runs": 6,
+  "validation_details": {
+    "replica_counts": [
+      1,
+      2,
+      6
+    ],
+    "short_repeats": 3,
+    "resume": "hash verified",
+    "forced_threshold_exit": 99,
+    "full_profile": "one run with 58 peak VUs and placeholder Lab ID",
+    "challenge_scripts": "steady and spike each load tested once with six replicas, 58 VUs, 70 seconds, placeholder",
+    "resource_quality": "Actual 2/2 OK; incomplete sample fixture correctly rejected",
+    "docx_layout": "4-page draft viewed in Word; corrected title font, heading style and table header",
+    "documentation": "Video script, submission checklist and README refreshed",
+    "docx_sr128": "Viewed in Microsoft Word; median table split repaired, five-page document re-opened",
+    "screenshots": "Real Word screenshots and reopened A1, C1 routing, post-benchmark API evidence stored with provenance"
+  },
+  "completed_validation_challenge_runs": 2,
+  "video_script_status": "SR-128 draft based on actual results; recording pending",
+  "submission_status": "NOT_READY: verify PDF requirements and Lab ID; video not recorded"
+}
